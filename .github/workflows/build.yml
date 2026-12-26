@@ -29,9 +29,7 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Build MARVE Client
-        run: |
-          chmod +x gradlew
-          ./gradlew build
+        run: gradle build
 
       - name: Upload Build
         uses: actions/upload-artifact@v4
