@@ -29,11 +29,12 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Build MARVE Client
+        working-directory: marve-visuals-26.2
         run: gradle build
 
       - name: Upload Build
         uses: actions/upload-artifact@v4
         with:
           name: MARVE-Client
-          path: build/libs/*.jar
+          path: marve-visuals-26.2/build/libs/*.jar
           if-no-files-found: error
