@@ -1,0 +1,2 @@
+{ "required": true, "package": "dev.marve.visuals.fabric.mixin", "compatibilityLevel": "JAVA_25",
+  "client": ["SkyMixin", "CrosshairMixin", "MouseMixin"], "injectors": { "defaultRequire": 1 } }

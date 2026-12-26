@@ -1,0 +1,11 @@
+Marve Visuals 26.2 - so bekommst du die .jar
+
+1. Auf github.com einloggen und ein neues Repository anlegen.
+2. "uploading an existing file" anklicken und den INHALT dieses Ordners reinziehen
+   (auch den Ordner .github), dann "Commit changes".
+3. Oben auf "Actions" -> den Lauf "build" abwarten.
+4. Grün: unten "marve-visuals-jar" herunterladen.
+   Rot: den Lauf öffnen, die Fehlerzeilen kopieren und an Claude schicken.
+5. Die .jar ohne "sources" im Namen + Fabric API in den mods-Ordner (Minecraft 26.2, Fabric Loader 0.19.3+).
+
+Menü: F6    HUD-Editor: H
